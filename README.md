@@ -39,6 +39,20 @@ $ curl http://localhost:8000/
 {"message":"Hello, World!"}
 ```
 
+使用 fastapi 命令运行程序：~~~~
+
+```bash
+uv add "fastapi[standard]"
+
+fastapi dev # 自动热重载，调试友好，相当于 uvicorn --reload
+# 或
+fastapi run
+# 或
+fastapi dev ./main.py
+# 或
+fastapi run ./main.py
+```
+
 Get FastAPI docs from <http://localhost:8000/docs>
 
 ## FastAPI 路径装饰器
